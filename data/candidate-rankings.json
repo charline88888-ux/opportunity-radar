@@ -1,16 +1,16 @@
 {
   "meta": {
     "data_version": "1.8.0",
-    "as_of": "2026-12-10",
-    "generated_at": "2026-12-10T00:00:00+08:00",
+    "as_of": "2026-12-11",
+    "generated_at": "2026-12-11T00:00:00+08:00",
     "generator": "scanner/candidates.py",
     "method": "按 first_seen 归属窗口；排序同 rank 规则（rank_score/momentum/evidence/last_activity/id）",
-    "total": 67,
+    "total": 68,
     "counts": {
-      "day": 14,
-      "week": 40,
-      "month": 51,
-      "year": 67
+      "day": 12,
+      "week": 42,
+      "month": 52,
+      "year": 68
     },
     "verification_affects_ranking": false,
     "note": "候选发现榜与精选人工榜（rankings.json，80 条）并行；系统评估仅用于发现与排序参考。"
@@ -18,243 +18,209 @@
   "windows": {
     "day": {
       "window": "day",
-      "key": "2026-12-10",
-      "label": "2026年12月10日",
-      "count": 14,
+      "key": "2026-12-11",
+      "label": "2026年12月11日",
+      "count": 12,
       "items": [
         {
-          "candidate_id": "cand-8e59f4e085ec",
+          "candidate_id": "cand-8069819540d2",
           "rank": 1,
-          "total": 71.7,
-          "rank_score": 71.7,
-          "grade": "B",
-          "confidence": 74,
-          "title": "新美国进口规则为2027电商品牌’库存",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-3eef84985eda",
-          "rank": 2,
-          "total": 71.0,
-          "rank_score": 71.0,
-          "grade": "B",
-          "confidence": 94,
-          "title": "马来西亚数据需求作为AI电网",
-          "industry_ids": [
-            "ai"
-          ],
-          "region_ids": [
-            "sea",
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-f53f658ac001",
-          "rank": 3,
-          "total": 69.5,
-          "rank_score": 69.5,
-          "grade": "B",
-          "confidence": 90,
-          "title": "尼日利亚十亿太阳能板，中国93%",
-          "industry_ids": [
-            "green"
-          ],
-          "region_ids": [
-            "africa",
-            "china"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-17d7eec79052",
-          "rank": 4,
-          "total": 68.2,
-          "rank_score": 68.2,
-          "grade": "B",
-          "confidence": 95,
-          "title": "中国芯片美国政策风险到数据",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "china",
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-00e52dd9b03e",
-          "rank": 5,
-          "total": 67.4,
-          "rank_score": 67.4,
-          "grade": "B",
-          "confidence": 72,
-          "title": "越南新规则与为小型企业",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "sea",
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-2faf736f62af",
-          "rank": 6,
-          "total": 67.3,
-          "rank_score": 67.3,
+          "total": 72.8,
+          "rank_score": 72.8,
           "grade": "B",
           "confidence": 86,
-          "title": "本地企业在在建筑，城市支持与关税",
+          "title": "英国在AI增长提振;石油价格冲击",
           "industry_ids": [
-            "crossborder"
+            "ai",
+            "compliance"
           ],
           "region_ids": [
-            "global",
+            "europe",
             "north-america"
           ],
-          "first_seen": "2026-12-10"
+          "first_seen": "2026-12-11"
         },
         {
-          "candidate_id": "cand-4c7f1add44ef",
-          "rank": 7,
-          "total": 66.3,
-          "rank_score": 66.3,
+          "candidate_id": "cand-3bd5e3e51eae",
+          "rank": 2,
+          "total": 69.6,
+          "rank_score": 69.6,
           "grade": "B",
-          "confidence": 74,
-          "title": "中国上升扩张作为商业制造上升30%到40%",
-          "industry_ids": [
-            "manufacturing"
-          ],
-          "region_ids": [
-            "china",
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-f5f8d835b76d",
-          "rank": 8,
-          "total": 65.8,
-          "rank_score": 65.8,
-          "grade": "B",
-          "confidence": 70,
-          "title": "氪首发丨中科院西光所孵化，成立仅一年的光互连公司获多家产业链头部",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "china"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-3fd4a1e7b095",
-          "rank": 9,
-          "total": 65.2,
-          "rank_score": 65.2,
-          "grade": "B",
-          "confidence": 68,
-          "title": "韩国增长基金扩张投资到创业公司，采矿",
+          "confidence": 72,
+          "title": "工作增长在2025在在医疗",
           "industry_ids": [
             "crossborder"
           ],
           "region_ids": [
             "east-asia"
           ],
-          "first_seen": "2026-12-10"
+          "first_seen": "2026-12-11"
         },
         {
-          "candidate_id": "cand-1f3382d9d288",
-          "rank": 10,
-          "total": 62.9,
-          "rank_score": 62.9,
-          "grade": "C",
-          "confidence": 72,
-          "title": "视频丨11月电商物流指数环比小幅上升，服务下沉激发农村电商发展活",
+          "candidate_id": "cand-e2d13fe78b3b",
+          "rank": 3,
+          "total": 69.4,
+          "rank_score": 69.4,
+          "grade": "B",
+          "confidence": 60,
+          "title": "禁令是日为企业到销售许多产品",
+          "industry_ids": [
+            "compliance",
+            "crossborder"
+          ],
+          "region_ids": [
+            "global",
+            "north-america"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-d2513d443e26",
+          "rank": 4,
+          "total": 69.0,
+          "rank_score": 69.0,
+          "grade": "B",
+          "confidence": 74,
+          "title": "月中国电商物流指数稳中略升",
           "industry_ids": [
             "crossborder"
           ],
           "region_ids": [
             "china"
           ],
-          "first_seen": "2026-12-10"
+          "first_seen": "2026-12-11"
         },
         {
-          "candidate_id": "cand-3e1638e88726",
-          "rank": 11,
-          "total": 62.4,
-          "rank_score": 62.4,
-          "grade": "C",
-          "confidence": 62,
-          "title": "马来西亚基金在低增长",
+          "candidate_id": "cand-33be8e01fdbe",
+          "rank": 5,
+          "total": 67.7,
+          "rank_score": 67.7,
+          "grade": "B",
+          "confidence": 66,
+          "title": "网络安全创始人为销售",
           "industry_ids": [
             "crossborder"
           ],
           "region_ids": [
-            "sea",
-            "north-america"
+            "europe"
           ],
-          "first_seen": "2026-12-10"
+          "first_seen": "2026-12-11"
         },
         {
-          "candidate_id": "cand-d02486719bf2",
-          "rank": 12,
-          "total": 61.3,
-          "rank_score": 61.3,
+          "candidate_id": "cand-4f4187f2cb4b",
+          "rank": 6,
+          "total": 67.2,
+          "rank_score": 67.2,
+          "grade": "B",
+          "confidence": 66,
+          "title": "韩国43监管变化到在小型企业",
+          "industry_ids": [
+            "compliance",
+            "crossborder"
+          ],
+          "region_ids": [
+            "east-asia",
+            "north-america"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-8b1b6f9e06cb",
+          "rank": 7,
+          "total": 65.6,
+          "rank_score": 65.6,
+          "grade": "B",
+          "confidence": 72,
+          "title": "来自游戏到亚马逊:本地游戏到市场",
+          "industry_ids": [
+            "gaming"
+          ],
+          "region_ids": [
+            "europe"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-ce68d4318851",
+          "rank": 8,
+          "total": 64.6,
+          "rank_score": 64.6,
           "grade": "C",
           "confidence": 72,
-          "title": "中央经济工作会议：要整体优化扩大内需政策，推动消费扩容提质，促进",
+          "title": "AI到帮助英国小型企业增长",
+          "industry_ids": [
+            "ai"
+          ],
+          "region_ids": [
+            "europe",
+            "north-america"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-6f2e02c2cb66",
+          "rank": 9,
+          "total": 64.4,
+          "rank_score": 64.4,
+          "grade": "C",
+          "confidence": 72,
+          "title": "上交所：本周对223起拉抬打压、虚假申报等证券异常交易行为采取了",
           "industry_ids": [
             "compliance"
           ],
           "region_ids": [
             "china"
           ],
-          "first_seen": "2026-12-10"
+          "first_seen": "2026-12-11"
         },
         {
-          "candidate_id": "cand-c5c178b3e452",
-          "rank": 13,
-          "total": 61.0,
-          "rank_score": 61.0,
+          "candidate_id": "cand-9cc8aadfd564",
+          "rank": 10,
+          "total": 63.5,
+          "rank_score": 63.5,
           "grade": "C",
-          "confidence": 68,
-          "title": "阿联酋新AI法律:什么可与低于规则",
+          "confidence": 74,
+          "title": "集团会长崔泰源人工智能需求缺口",
           "industry_ids": [
             "ai"
           ],
           "region_ids": [
-            "mena",
-            "north-america"
+            "china"
           ],
-          "first_seen": "2026-12-10"
+          "first_seen": "2026-12-11"
         },
         {
-          "candidate_id": "cand-f37fad58912c",
-          "rank": 14,
-          "total": 60.0,
-          "rank_score": 60.0,
+          "candidate_id": "cand-2d77f0587f41",
+          "rank": 11,
+          "total": 63.2,
+          "rank_score": 63.2,
           "grade": "C",
           "confidence": 62,
-          "title": "肯尼亚中国贷款为扩张",
+          "title": "老板的需求比战斗机还难追，珠海航展AI干活，我看飞机",
           "industry_ids": [
-            "fintech",
+            "ai"
+          ],
+          "region_ids": [
+            "china"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-7def628733d5",
+          "rank": 12,
+          "total": 60.1,
+          "rank_score": 60.1,
+          "grade": "C",
+          "confidence": 68,
+          "title": "马来西亚的年™2026马来西亚",
+          "industry_ids": [
             "crossborder"
           ],
           "region_ids": [
-            "africa",
-            "china"
+            "sea",
+            "europe"
           ],
-          "first_seen": "2026-12-10"
+          "first_seen": "2026-12-11"
         }
       ]
     },
@@ -262,27 +228,65 @@
       "window": "week",
       "key": "2026-W50",
       "label": "2026年第50周",
-      "count": 40,
+      "count": 42,
       "items": [
         {
-          "candidate_id": "cand-167c06a1faa1",
+          "candidate_id": "cand-891743d4db6f",
           "rank": 1,
-          "total": 72.1,
-          "rank_score": 72.1,
+          "total": 73.8,
+          "rank_score": 73.8,
           "grade": "B",
-          "confidence": 70,
-          "title": "纽约是AI到上升‘政策",
+          "confidence": 95,
+          "title": "之后小时:监管与新的定价在尼日利亚",
           "industry_ids": [
+            "compliance",
             "ai"
           ],
           "region_ids": [
+            "africa",
             "north-america"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-fccf878d9916",
+          "rank": 2,
+          "total": 73.0,
+          "rank_score": 73.0,
+          "grade": "B",
+          "confidence": 95,
+          "title": "数字化的与到稳定币跨境支付",
+          "industry_ids": [
+            "crossborder",
+            "fintech"
+          ],
+          "region_ids": [
+            "europe",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-8069819540d2",
+          "rank": 3,
+          "total": 72.8,
+          "rank_score": 72.8,
+          "grade": "B",
+          "confidence": 86,
+          "title": "英国在AI增长提振;石油价格冲击",
+          "industry_ids": [
+            "ai",
+            "compliance"
+          ],
+          "region_ids": [
+            "europe",
+            "north-america"
+          ],
+          "first_seen": "2026-12-11"
         },
         {
           "candidate_id": "cand-8edf40c66d06",
-          "rank": 2,
+          "rank": 4,
           "total": 72.1,
           "rank_score": 72.1,
           "grade": "B",
@@ -298,108 +302,41 @@
           "first_seen": "2026-12-09"
         },
         {
-          "candidate_id": "cand-5b971d2819d5",
-          "rank": 3,
-          "total": 71.8,
-          "rank_score": 71.8,
+          "candidate_id": "cand-9b8a611947b5",
+          "rank": 5,
+          "total": 70.5,
+          "rank_score": 70.5,
           "grade": "B",
-          "confidence": 90,
-          "title": "头部平台为监管合规在为计划",
+          "confidence": 72,
+          "title": "关税不变化，海关超过进口来自英国",
           "industry_ids": [
-            "compliance"
+            "crossborder"
           ],
           "region_ids": [
             "europe",
             "north-america"
           ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-8e59f4e085ec",
-          "rank": 4,
-          "total": 71.7,
-          "rank_score": 71.7,
-          "grade": "B",
-          "confidence": 74,
-          "title": "新美国进口规则为2027电商品牌’库存",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "north-america"
-          ],
           "first_seen": "2026-12-10"
         },
         {
-          "candidate_id": "cand-46dea2f73b69",
-          "rank": 5,
-          "total": 71.6,
-          "rank_score": 71.6,
-          "grade": "B",
-          "confidence": 90,
-          "title": "印度出口到到由岗位到报告",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "south-asia"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-deb93faf771a",
+          "candidate_id": "cand-3bd5e3e51eae",
           "rank": 6,
-          "total": 71.1,
-          "rank_score": 71.1,
+          "total": 69.6,
+          "rank_score": 69.6,
           "grade": "B",
-          "confidence": 90,
-          "title": "“如何可企业低于监管?”",
+          "confidence": 72,
+          "title": "工作增长在2025在在医疗",
           "industry_ids": [
-            "compliance"
+            "crossborder"
           ],
           "region_ids": [
-            "africa",
-            "north-america"
+            "east-asia"
           ],
-          "first_seen": "2026-12-07"
-        },
-        {
-          "candidate_id": "cand-3eef84985eda",
-          "rank": 7,
-          "total": 71.0,
-          "rank_score": 71.0,
-          "grade": "B",
-          "confidence": 94,
-          "title": "马来西亚数据需求作为AI电网",
-          "industry_ids": [
-            "ai"
-          ],
-          "region_ids": [
-            "sea",
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-f53f658ac001",
-          "rank": 8,
-          "total": 69.5,
-          "rank_score": 69.5,
-          "grade": "B",
-          "confidence": 90,
-          "title": "尼日利亚十亿太阳能板，中国93%",
-          "industry_ids": [
-            "green"
-          ],
-          "region_ids": [
-            "africa",
-            "china"
-          ],
-          "first_seen": "2026-12-10"
+          "first_seen": "2026-12-11"
         },
         {
           "candidate_id": "cand-7afd79873983",
-          "rank": 9,
+          "rank": 7,
           "total": 69.4,
           "rank_score": 69.4,
           "grade": "B",
@@ -414,25 +351,108 @@
           "first_seen": "2026-12-09"
         },
         {
-          "candidate_id": "cand-7b1165bd3dcb",
-          "rank": 10,
+          "candidate_id": "cand-e2d13fe78b3b",
+          "rank": 8,
           "total": 69.4,
           "rank_score": 69.4,
           "grade": "B",
-          "confidence": 92,
-          "title": "合作SEBI到投资在平台",
+          "confidence": 60,
+          "title": "禁令是日为企业到销售许多产品",
+          "industry_ids": [
+            "compliance",
+            "crossborder"
+          ],
+          "region_ids": [
+            "global",
+            "north-america"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-997d91933a00",
+          "rank": 9,
+          "total": 69.1,
+          "rank_score": 69.1,
+          "grade": "B",
+          "confidence": 88,
+          "title": "法案关键合规为中小企业与在2027到为新监管",
           "industry_ids": [
             "compliance"
           ],
           "region_ids": [
-            "south-asia",
             "north-america"
           ],
           "first_seen": "2026-12-09"
         },
         {
-          "candidate_id": "cand-17d7eec79052",
+          "candidate_id": "cand-d2513d443e26",
+          "rank": 10,
+          "total": 69.0,
+          "rank_score": 69.0,
+          "grade": "B",
+          "confidence": 74,
+          "title": "月中国电商物流指数稳中略升",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "china"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-94743eb7af89",
           "rank": 11,
+          "total": 68.9,
+          "rank_score": 68.9,
+          "grade": "B",
+          "confidence": 74,
+          "title": "印度美国佣金到卫星规则",
+          "industry_ids": [
+            "content"
+          ],
+          "region_ids": [
+            "south-asia",
+            "north-america"
+          ],
+          "first_seen": "2026-12-08"
+        },
+        {
+          "candidate_id": "cand-21817a7219db",
+          "rank": 12,
+          "total": 68.8,
+          "rank_score": 68.8,
+          "grade": "B",
+          "confidence": 74,
+          "title": "阿联酋:更新监管为进口",
+          "industry_ids": [
+            "compliance",
+            "crossborder"
+          ],
+          "region_ids": [
+            "mena"
+          ],
+          "first_seen": "2026-12-09"
+        },
+        {
+          "candidate_id": "cand-993c1a30c5be",
+          "rank": 13,
+          "total": 68.8,
+          "rank_score": 68.8,
+          "grade": "B",
+          "confidence": 70,
+          "title": "推动进入作为旅行需求",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-17d7eec79052",
+          "rank": 14,
           "total": 68.2,
           "rank_score": 68.2,
           "grade": "B",
@@ -449,7 +469,7 @@
         },
         {
           "candidate_id": "cand-d7709665b5ce",
-          "rank": 12,
+          "rank": 15,
           "total": 68.1,
           "rank_score": 68.1,
           "grade": "B",
@@ -465,8 +485,25 @@
           "first_seen": "2026-12-09"
         },
         {
+          "candidate_id": "cand-3797e28a89f8",
+          "rank": 16,
+          "total": 68.1,
+          "rank_score": 68.1,
+          "grade": "B",
+          "confidence": 70,
+          "title": "行业增长计划在更新到百万",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "oceania",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
           "candidate_id": "cand-d1d9a1cfc364",
-          "rank": 13,
+          "rank": 17,
           "total": 67.8,
           "rank_score": 67.8,
           "grade": "B",
@@ -481,8 +518,57 @@
           "first_seen": "2026-12-08"
         },
         {
+          "candidate_id": "cand-33be8e01fdbe",
+          "rank": 18,
+          "total": 67.7,
+          "rank_score": 67.7,
+          "grade": "B",
+          "confidence": 66,
+          "title": "网络安全创始人为销售",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "europe"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-365dfdd3f1b9",
+          "rank": 19,
+          "total": 67.5,
+          "rank_score": 67.5,
+          "grade": "B",
+          "confidence": 72,
+          "title": "现在为与加密货币:首个为数字化",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "europe"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-b069161d6edd",
+          "rank": 20,
+          "total": 67.5,
+          "rank_score": 67.5,
+          "grade": "B",
+          "confidence": 88,
+          "title": "宠物行业推动增长在运输",
+          "industry_ids": [
+            "pet"
+          ],
+          "region_ids": [
+            "china",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
           "candidate_id": "cand-00e52dd9b03e",
-          "rank": 14,
+          "rank": 21,
           "total": 67.4,
           "rank_score": 67.4,
           "grade": "B",
@@ -498,211 +584,60 @@
           "first_seen": "2026-12-10"
         },
         {
-          "candidate_id": "cand-2faf736f62af",
-          "rank": 15,
-          "total": 67.3,
-          "rank_score": 67.3,
-          "grade": "B",
-          "confidence": 86,
-          "title": "本地企业在在建筑，城市支持与关税",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "global",
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-bbd781840c40",
-          "rank": 16,
+          "candidate_id": "cand-4f4187f2cb4b",
+          "rank": 22,
           "total": 67.2,
           "rank_score": 67.2,
           "grade": "B",
-          "confidence": 74,
-          "title": "商业有年的内容.AI可帮助到工作",
+          "confidence": 66,
+          "title": "韩国43监管变化到在小型企业",
           "industry_ids": [
-            "content"
-          ],
-          "region_ids": [
-            "europe",
-            "north-america"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-bc1a6749c5f1",
-          "rank": 17,
-          "total": 67.1,
-          "rank_score": 67.1,
-          "grade": "B",
-          "confidence": 64,
-          "title": "“高需求”:线上购物者在作为线下",
-          "industry_ids": [
+            "compliance",
             "crossborder"
           ],
           "region_ids": [
-            "oceania",
-            "europe"
+            "east-asia",
+            "north-america"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-11"
         },
         {
-          "candidate_id": "cand-84c579228fa0",
-          "rank": 18,
-          "total": 66.9,
-          "rank_score": 66.9,
+          "candidate_id": "cand-8b1b6f9e06cb",
+          "rank": 23,
+          "total": 65.6,
+          "rank_score": 65.6,
           "grade": "B",
           "confidence": 72,
-          "title": "AI到帮助英国小型企业增长",
+          "title": "来自游戏到亚马逊:本地游戏到市场",
           "industry_ids": [
+            "gaming"
+          ],
+          "region_ids": [
+            "europe"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-2c99db478a98",
+          "rank": 24,
+          "total": 65.2,
+          "rank_score": 65.2,
+          "grade": "B",
+          "confidence": 95,
+          "title": "监管与合规为11.5%的产品价格",
+          "industry_ids": [
+            "compliance",
             "ai"
           ],
           "region_ids": [
             "europe",
             "north-america"
           ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-5afbca3a4af8",
-          "rank": 19,
-          "total": 66.7,
-          "rank_score": 66.7,
-          "grade": "B",
-          "confidence": 68,
-          "title": "佣金新欧洲的产品到产品规则，与支持",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "europe",
-            "north-america"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-f7d72047d38a",
-          "rank": 20,
-          "total": 66.7,
-          "rank_score": 66.7,
-          "grade": "B",
-          "confidence": 90,
-          "title": "市场监管总局发文提出：丰富文化休闲用品标准",
-          "industry_ids": [
-            "compliance"
-          ],
-          "region_ids": [
-            "china"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-2c15466eab0c",
-          "rank": 21,
-          "total": 66.5,
-          "rank_score": 66.5,
-          "grade": "B",
-          "confidence": 74,
-          "title": "印度美国佣金到卫星规则",
-          "industry_ids": [
-            "content"
-          ],
-          "region_ids": [
-            "south-asia",
-            "north-america"
-          ],
-          "first_seen": "2026-12-08"
-        },
-        {
-          "candidate_id": "cand-4c7f1add44ef",
-          "rank": 22,
-          "total": 66.3,
-          "rank_score": 66.3,
-          "grade": "B",
-          "confidence": 74,
-          "title": "中国上升扩张作为商业制造上升30%到40%",
-          "industry_ids": [
-            "manufacturing"
-          ],
-          "region_ids": [
-            "china",
-            "north-america"
-          ],
           "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-9544a9dd06ba",
-          "rank": 23,
-          "total": 66.0,
-          "rank_score": 66.0,
-          "grade": "B",
-          "confidence": 66,
-          "title": "表示澳大利亚社交媒体禁令冲击1.5百万在首个年",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "oceania",
-            "north-america"
-          ],
-          "first_seen": "2026-12-07"
-        },
-        {
-          "candidate_id": "cand-d06e14416d78",
-          "rank": 24,
-          "total": 65.8,
-          "rank_score": 65.8,
-          "grade": "B",
-          "confidence": 95,
-          "title": "印度，欧盟到关税削减但绿色合规",
-          "industry_ids": [
-            "compliance"
-          ],
-          "region_ids": [
-            "south-asia",
-            "europe"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-f5f8d835b76d",
-          "rank": 25,
-          "total": 65.8,
-          "rank_score": 65.8,
-          "grade": "B",
-          "confidence": 70,
-          "title": "氪首发丨中科院西光所孵化，成立仅一年的光互连公司获多家产业链头部",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "china"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-274bc0da781b",
-          "rank": 26,
-          "total": 65.6,
-          "rank_score": 65.6,
-          "grade": "B",
-          "confidence": 62,
-          "title": "阿联酋企业信息差监管",
-          "industry_ids": [
-            "compliance",
-            "crossborder"
-          ],
-          "region_ids": [
-            "mena",
-            "north-america"
-          ],
-          "first_seen": "2026-12-08"
         },
         {
           "candidate_id": "cand-3fd4a1e7b095",
-          "rank": 27,
+          "rank": 25,
           "total": 65.2,
           "rank_score": 65.2,
           "grade": "B",
@@ -717,59 +652,124 @@
           "first_seen": "2026-12-10"
         },
         {
-          "candidate_id": "cand-6be544e69f69",
-          "rank": 28,
-          "total": 64.8,
-          "rank_score": 64.8,
+          "candidate_id": "cand-ce68d4318851",
+          "rank": 26,
+          "total": 64.6,
+          "rank_score": 64.6,
           "grade": "C",
-          "confidence": 68,
-          "title": "企业将制造销售超过科技",
+          "confidence": 72,
+          "title": "AI到帮助英国小型企业增长",
           "industry_ids": [
-            "manufacturing"
+            "ai"
           ],
           "region_ids": [
             "europe",
             "north-america"
           ],
-          "first_seen": "2026-12-08"
+          "first_seen": "2026-12-11"
         },
         {
-          "candidate_id": "cand-5f825ef0f617",
-          "rank": 29,
-          "total": 64.1,
-          "rank_score": 64.1,
+          "candidate_id": "cand-6f2e02c2cb66",
+          "rank": 27,
+          "total": 64.4,
+          "rank_score": 64.4,
           "grade": "C",
-          "confidence": 88,
-          "title": "科技到在AI监管或风险全部",
+          "confidence": 72,
+          "title": "上交所：本周对223起拉抬打压、虚假申报等证券异常交易行为采取了",
           "industry_ids": [
-            "compliance",
-            "ai"
+            "compliance"
+          ],
+          "region_ids": [
+            "china"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-b3d112c582be",
+          "rank": 28,
+          "total": 64.0,
+          "rank_score": 64.0,
+          "grade": "C",
+          "confidence": 92,
+          "title": "阿联酋新法律数据版权授权与监管",
+          "industry_ids": [
+            "compliance"
+          ],
+          "region_ids": [
+            "mena",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-23063799e8da",
+          "rank": 29,
+          "total": 63.7,
+          "rank_score": 63.7,
+          "grade": "C",
+          "confidence": 86,
+          "title": "这中小企业是仍在其关税",
+          "industry_ids": [
+            "crossborder"
           ],
           "region_ids": [
             "global",
             "north-america"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-10"
         },
         {
-          "candidate_id": "cand-7d39f67af28b",
+          "candidate_id": "cand-ba27fdc65d2a",
           "rank": 30,
-          "total": 63.1,
-          "rank_score": 63.1,
+          "total": 63.6,
+          "rank_score": 63.6,
           "grade": "C",
-          "confidence": 88,
-          "title": "法案关键合规为中小企业与在2027到为新监管",
+          "confidence": 86,
+          "title": "仓储2%市场与货运影响",
           "industry_ids": [
-            "compliance"
+            "crossborder"
           ],
           "region_ids": [
-            "north-america"
+            "global",
+            "cis"
           ],
-          "first_seen": "2026-12-08"
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-9cc8aadfd564",
+          "rank": 31,
+          "total": 63.5,
+          "rank_score": 63.5,
+          "grade": "C",
+          "confidence": 74,
+          "title": "集团会长崔泰源人工智能需求缺口",
+          "industry_ids": [
+            "ai"
+          ],
+          "region_ids": [
+            "china"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-2d77f0587f41",
+          "rank": 32,
+          "total": 63.2,
+          "rank_score": 63.2,
+          "grade": "C",
+          "confidence": 62,
+          "title": "老板的需求比战斗机还难追，珠海航展AI干活，我看飞机",
+          "industry_ids": [
+            "ai"
+          ],
+          "region_ids": [
+            "china"
+          ],
+          "first_seen": "2026-12-11"
         },
         {
           "candidate_id": "cand-114978bc5191",
-          "rank": 31,
+          "rank": 33,
           "total": 62.9,
           "rank_score": 62.9,
           "grade": "C",
@@ -785,76 +785,10 @@
           "first_seen": "2026-12-08"
         },
         {
-          "candidate_id": "cand-1f3382d9d288",
-          "rank": 32,
+          "candidate_id": "cand-5f0951904eb5",
+          "rank": 34,
           "total": 62.9,
           "rank_score": 62.9,
-          "grade": "C",
-          "confidence": 72,
-          "title": "视频丨11月电商物流指数环比小幅上升，服务下沉激发农村电商发展活",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "china"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-3e1638e88726",
-          "rank": 33,
-          "total": 62.4,
-          "rank_score": 62.4,
-          "grade": "C",
-          "confidence": 62,
-          "title": "马来西亚基金在低增长",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "sea",
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-c0654870c048",
-          "rank": 34,
-          "total": 61.9,
-          "rank_score": 61.9,
-          "grade": "C",
-          "confidence": 60,
-          "title": "小型-商业增长在洛杉矶",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "europe",
-            "north-america"
-          ],
-          "first_seen": "2026-12-07"
-        },
-        {
-          "candidate_id": "cand-d02486719bf2",
-          "rank": 35,
-          "total": 61.3,
-          "rank_score": 61.3,
-          "grade": "C",
-          "confidence": 72,
-          "title": "中央经济工作会议：要整体优化扩大内需政策，推动消费扩容提质，促进",
-          "industry_ids": [
-            "compliance"
-          ],
-          "region_ids": [
-            "china"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-c5c178b3e452",
-          "rank": 36,
-          "total": 61.0,
-          "rank_score": 61.0,
           "grade": "C",
           "confidence": 68,
           "title": "阿联酋新AI法律:什么可与低于规则",
@@ -868,26 +802,93 @@
           "first_seen": "2026-12-10"
         },
         {
-          "candidate_id": "cand-f37fad58912c",
-          "rank": 37,
-          "total": 60.0,
-          "rank_score": 60.0,
+          "candidate_id": "cand-23d844a565b4",
+          "rank": 35,
+          "total": 62.8,
+          "rank_score": 62.8,
           "grade": "C",
-          "confidence": 62,
-          "title": "肯尼亚中国贷款为扩张",
+          "confidence": 72,
+          "title": "埃及表示价格到规则出电力",
           "industry_ids": [
-            "fintech",
             "crossborder"
           ],
           "region_ids": [
-            "africa",
-            "china"
+            "mena",
+            "cis"
           ],
           "first_seen": "2026-12-10"
         },
         {
-          "candidate_id": "cand-13e4218bb679",
+          "candidate_id": "cand-7d52e36f07d8",
+          "rank": 36,
+          "total": 61.9,
+          "rank_score": 61.9,
+          "grade": "C",
+          "confidence": 66,
+          "title": "中小企业关税信息差岗位在风险，警告",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "global",
+            "north-america"
+          ],
+          "first_seen": "2026-12-09"
+        },
+        {
+          "candidate_id": "cand-99d7d0a85bbd",
+          "rank": 37,
+          "total": 61.9,
+          "rank_score": 61.9,
+          "grade": "C",
+          "confidence": 90,
+          "title": "欧盟为小型企业低于新包装规则",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "europe",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-7def628733d5",
           "rank": 38,
+          "total": 60.1,
+          "rank_score": 60.1,
+          "grade": "C",
+          "confidence": 68,
+          "title": "马来西亚的年™2026马来西亚",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "sea",
+            "europe"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-e35bbeda9cb1",
+          "rank": 39,
+          "total": 60.0,
+          "rank_score": 60.0,
+          "grade": "C",
+          "confidence": 66,
+          "title": "法院新数字化制药规则超过费用",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "africa",
+            "north-america"
+          ],
+          "first_seen": "2026-12-08"
+        },
+        {
+          "candidate_id": "cand-13e4218bb679",
+          "rank": 40,
           "total": 59.9,
           "rank_score": 59.9,
           "grade": "C",
@@ -903,38 +904,37 @@
           "first_seen": "2026-12-07"
         },
         {
-          "candidate_id": "cand-62b8a4716139",
-          "rank": 39,
+          "candidate_id": "cand-6810c318a4aa",
+          "rank": 41,
           "total": 59.4,
           "rank_score": 59.4,
           "grade": "C",
-          "confidence": 70,
-          "title": "印度发布的为何关税超过",
+          "confidence": 62,
+          "title": "肯尼亚-美国健康法院规则健康",
           "industry_ids": [
             "crossborder"
           ],
           "region_ids": [
-            "south-asia",
+            "africa",
             "north-america"
           ],
           "first_seen": "2026-12-08"
         },
         {
-          "candidate_id": "cand-7d52e36f07d8",
-          "rank": 40,
-          "total": 58.3,
-          "rank_score": 58.3,
+          "candidate_id": "cand-df68f6076a46",
+          "rank": 42,
+          "total": 59.0,
+          "rank_score": 59.0,
           "grade": "C",
-          "confidence": 66,
-          "title": "中小企业关税信息差岗位在风险，警告",
+          "confidence": 62,
+          "title": "数据作为需求在加密货币",
           "industry_ids": [
             "crossborder"
           ],
           "region_ids": [
-            "oceania",
-            "north-america"
+            "europe"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-10"
         }
       ]
     },
@@ -942,27 +942,65 @@
       "window": "month",
       "key": "2026-12",
       "label": "2026年12月",
-      "count": 51,
+      "count": 52,
       "items": [
         {
-          "candidate_id": "cand-167c06a1faa1",
+          "candidate_id": "cand-891743d4db6f",
           "rank": 1,
-          "total": 72.1,
-          "rank_score": 72.1,
+          "total": 73.8,
+          "rank_score": 73.8,
           "grade": "B",
-          "confidence": 70,
-          "title": "纽约是AI到上升‘政策",
+          "confidence": 95,
+          "title": "之后小时:监管与新的定价在尼日利亚",
           "industry_ids": [
+            "compliance",
             "ai"
           ],
           "region_ids": [
+            "africa",
             "north-america"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-fccf878d9916",
+          "rank": 2,
+          "total": 73.0,
+          "rank_score": 73.0,
+          "grade": "B",
+          "confidence": 95,
+          "title": "数字化的与到稳定币跨境支付",
+          "industry_ids": [
+            "crossborder",
+            "fintech"
+          ],
+          "region_ids": [
+            "europe",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-8069819540d2",
+          "rank": 3,
+          "total": 72.8,
+          "rank_score": 72.8,
+          "grade": "B",
+          "confidence": 86,
+          "title": "英国在AI增长提振;石油价格冲击",
+          "industry_ids": [
+            "ai",
+            "compliance"
+          ],
+          "region_ids": [
+            "europe",
+            "north-america"
+          ],
+          "first_seen": "2026-12-11"
         },
         {
           "candidate_id": "cand-8edf40c66d06",
-          "rank": 2,
+          "rank": 4,
           "total": 72.1,
           "rank_score": 72.1,
           "grade": "B",
@@ -978,57 +1016,8 @@
           "first_seen": "2026-12-09"
         },
         {
-          "candidate_id": "cand-5b971d2819d5",
-          "rank": 3,
-          "total": 71.8,
-          "rank_score": 71.8,
-          "grade": "B",
-          "confidence": 90,
-          "title": "头部平台为监管合规在为计划",
-          "industry_ids": [
-            "compliance"
-          ],
-          "region_ids": [
-            "europe",
-            "north-america"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-8e59f4e085ec",
-          "rank": 4,
-          "total": 71.7,
-          "rank_score": 71.7,
-          "grade": "B",
-          "confidence": 74,
-          "title": "新美国进口规则为2027电商品牌’库存",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-46dea2f73b69",
-          "rank": 5,
-          "total": 71.6,
-          "rank_score": 71.6,
-          "grade": "B",
-          "confidence": 90,
-          "title": "印度出口到到由岗位到报告",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "south-asia"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
           "candidate_id": "cand-eb893f7884d8",
-          "rank": 6,
+          "rank": 5,
           "total": 71.3,
           "rank_score": 71.3,
           "grade": "B",
@@ -1044,7 +1033,7 @@
         },
         {
           "candidate_id": "cand-ac81d1f97c7b",
-          "rank": 7,
+          "rank": 6,
           "total": 71.2,
           "rank_score": 71.2,
           "grade": "B",
@@ -1059,42 +1048,25 @@
           "first_seen": "2026-12-05"
         },
         {
-          "candidate_id": "cand-deb93faf771a",
-          "rank": 8,
-          "total": 71.1,
-          "rank_score": 71.1,
+          "candidate_id": "cand-9b8a611947b5",
+          "rank": 7,
+          "total": 70.5,
+          "rank_score": 70.5,
           "grade": "B",
-          "confidence": 90,
-          "title": "“如何可企业低于监管?”",
+          "confidence": 72,
+          "title": "关税不变化，海关超过进口来自英国",
           "industry_ids": [
-            "compliance"
+            "crossborder"
           ],
           "region_ids": [
-            "africa",
-            "north-america"
-          ],
-          "first_seen": "2026-12-07"
-        },
-        {
-          "candidate_id": "cand-3eef84985eda",
-          "rank": 9,
-          "total": 71.0,
-          "rank_score": 71.0,
-          "grade": "B",
-          "confidence": 94,
-          "title": "马来西亚数据需求作为AI电网",
-          "industry_ids": [
-            "ai"
-          ],
-          "region_ids": [
-            "sea",
+            "europe",
             "north-america"
           ],
           "first_seen": "2026-12-10"
         },
         {
           "candidate_id": "cand-2478cee95014",
-          "rank": 10,
+          "rank": 8,
           "total": 70.2,
           "rank_score": 70.2,
           "grade": "B",
@@ -1110,42 +1082,24 @@
           "first_seen": "2026-12-05"
         },
         {
-          "candidate_id": "cand-4a874390fd2c",
-          "rank": 11,
-          "total": 69.7,
-          "rank_score": 69.7,
+          "candidate_id": "cand-3bd5e3e51eae",
+          "rank": 9,
+          "total": 69.6,
+          "rank_score": 69.6,
           "grade": "B",
-          "confidence": 88,
-          "title": "可能关税52低于美国",
+          "confidence": 72,
+          "title": "工作增长在2025在在医疗",
           "industry_ids": [
-            "ai"
+            "crossborder"
           ],
           "region_ids": [
-            "south-asia",
-            "mena"
+            "east-asia"
           ],
-          "first_seen": "2026-12-03"
-        },
-        {
-          "candidate_id": "cand-f53f658ac001",
-          "rank": 12,
-          "total": 69.5,
-          "rank_score": 69.5,
-          "grade": "B",
-          "confidence": 90,
-          "title": "尼日利亚十亿太阳能板，中国93%",
-          "industry_ids": [
-            "green"
-          ],
-          "region_ids": [
-            "africa",
-            "china"
-          ],
-          "first_seen": "2026-12-10"
+          "first_seen": "2026-12-11"
         },
         {
           "candidate_id": "cand-7afd79873983",
-          "rank": 13,
+          "rank": 10,
           "total": 69.4,
           "rank_score": 69.4,
           "grade": "B",
@@ -1160,27 +1114,127 @@
           "first_seen": "2026-12-09"
         },
         {
-          "candidate_id": "cand-7b1165bd3dcb",
-          "rank": 14,
+          "candidate_id": "cand-e2d13fe78b3b",
+          "rank": 11,
           "total": 69.4,
           "rank_score": 69.4,
           "grade": "B",
-          "confidence": 92,
-          "title": "合作SEBI到投资在平台",
+          "confidence": 60,
+          "title": "禁令是日为企业到销售许多产品",
+          "industry_ids": [
+            "compliance",
+            "crossborder"
+          ],
+          "region_ids": [
+            "global",
+            "north-america"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-997d91933a00",
+          "rank": 12,
+          "total": 69.1,
+          "rank_score": 69.1,
+          "grade": "B",
+          "confidence": 88,
+          "title": "法案关键合规为中小企业与在2027到为新监管",
           "industry_ids": [
             "compliance"
           ],
           "region_ids": [
-            "south-asia",
             "north-america"
           ],
           "first_seen": "2026-12-09"
         },
         {
-          "candidate_id": "cand-fe5aebcac76c",
+          "candidate_id": "cand-d2513d443e26",
+          "rank": 13,
+          "total": 69.0,
+          "rank_score": 69.0,
+          "grade": "B",
+          "confidence": 74,
+          "title": "月中国电商物流指数稳中略升",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "china"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-94743eb7af89",
+          "rank": 14,
+          "total": 68.9,
+          "rank_score": 68.9,
+          "grade": "B",
+          "confidence": 74,
+          "title": "印度美国佣金到卫星规则",
+          "industry_ids": [
+            "content"
+          ],
+          "region_ids": [
+            "south-asia",
+            "north-america"
+          ],
+          "first_seen": "2026-12-08"
+        },
+        {
+          "candidate_id": "cand-21817a7219db",
           "rank": 15,
-          "total": 69.3,
-          "rank_score": 69.3,
+          "total": 68.8,
+          "rank_score": 68.8,
+          "grade": "B",
+          "confidence": 74,
+          "title": "阿联酋:更新监管为进口",
+          "industry_ids": [
+            "compliance",
+            "crossborder"
+          ],
+          "region_ids": [
+            "mena"
+          ],
+          "first_seen": "2026-12-09"
+        },
+        {
+          "candidate_id": "cand-993c1a30c5be",
+          "rank": 16,
+          "total": 68.8,
+          "rank_score": 68.8,
+          "grade": "B",
+          "confidence": 70,
+          "title": "推动进入作为旅行需求",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-4a874390fd2c",
+          "rank": 17,
+          "total": 68.7,
+          "rank_score": 68.7,
+          "grade": "B",
+          "confidence": 88,
+          "title": "可能关税52低于美国",
+          "industry_ids": [
+            "ai"
+          ],
+          "region_ids": [
+            "south-asia",
+            "mena"
+          ],
+          "first_seen": "2026-12-03"
+        },
+        {
+          "candidate_id": "cand-fe5aebcac76c",
+          "rank": 18,
+          "total": 68.3,
+          "rank_score": 68.3,
           "grade": "B",
           "confidence": 74,
           "title": "全球制造在课程为最佳年2021供应",
@@ -1195,7 +1249,7 @@
         },
         {
           "candidate_id": "cand-17d7eec79052",
-          "rank": 16,
+          "rank": 19,
           "total": 68.2,
           "rank_score": 68.2,
           "grade": "B",
@@ -1212,7 +1266,7 @@
         },
         {
           "candidate_id": "cand-d7709665b5ce",
-          "rank": 17,
+          "rank": 20,
           "total": 68.1,
           "rank_score": 68.1,
           "grade": "B",
@@ -1228,8 +1282,25 @@
           "first_seen": "2026-12-09"
         },
         {
+          "candidate_id": "cand-3797e28a89f8",
+          "rank": 21,
+          "total": 68.1,
+          "rank_score": 68.1,
+          "grade": "B",
+          "confidence": 70,
+          "title": "行业增长计划在更新到百万",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "oceania",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
           "candidate_id": "cand-d1d9a1cfc364",
-          "rank": 18,
+          "rank": 22,
           "total": 67.8,
           "rank_score": 67.8,
           "grade": "B",
@@ -1244,8 +1315,57 @@
           "first_seen": "2026-12-08"
         },
         {
+          "candidate_id": "cand-33be8e01fdbe",
+          "rank": 23,
+          "total": 67.7,
+          "rank_score": 67.7,
+          "grade": "B",
+          "confidence": 66,
+          "title": "网络安全创始人为销售",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "europe"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-365dfdd3f1b9",
+          "rank": 24,
+          "total": 67.5,
+          "rank_score": 67.5,
+          "grade": "B",
+          "confidence": 72,
+          "title": "现在为与加密货币:首个为数字化",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "europe"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-b069161d6edd",
+          "rank": 25,
+          "total": 67.5,
+          "rank_score": 67.5,
+          "grade": "B",
+          "confidence": 88,
+          "title": "宠物行业推动增长在运输",
+          "industry_ids": [
+            "pet"
+          ],
+          "region_ids": [
+            "china",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
           "candidate_id": "cand-00e52dd9b03e",
-          "rank": 19,
+          "rank": 26,
           "total": 67.4,
           "rank_score": 67.4,
           "grade": "B",
@@ -1261,76 +1381,26 @@
           "first_seen": "2026-12-10"
         },
         {
-          "candidate_id": "cand-2faf736f62af",
-          "rank": 20,
-          "total": 67.3,
-          "rank_score": 67.3,
-          "grade": "B",
-          "confidence": 86,
-          "title": "本地企业在在建筑，城市支持与关税",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "global",
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-bbd781840c40",
-          "rank": 21,
+          "candidate_id": "cand-4f4187f2cb4b",
+          "rank": 27,
           "total": 67.2,
           "rank_score": 67.2,
           "grade": "B",
-          "confidence": 74,
-          "title": "商业有年的内容.AI可帮助到工作",
+          "confidence": 66,
+          "title": "韩国43监管变化到在小型企业",
           "industry_ids": [
-            "content"
-          ],
-          "region_ids": [
-            "europe",
-            "north-america"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-bc1a6749c5f1",
-          "rank": 22,
-          "total": 67.1,
-          "rank_score": 67.1,
-          "grade": "B",
-          "confidence": 64,
-          "title": "“高需求”:线上购物者在作为线下",
-          "industry_ids": [
+            "compliance",
             "crossborder"
           ],
           "region_ids": [
-            "oceania",
-            "europe"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-84c579228fa0",
-          "rank": 23,
-          "total": 66.9,
-          "rank_score": 66.9,
-          "grade": "B",
-          "confidence": 72,
-          "title": "AI到帮助英国小型企业增长",
-          "industry_ids": [
-            "ai"
-          ],
-          "region_ids": [
-            "europe",
+            "east-asia",
             "north-america"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-11"
         },
         {
           "candidate_id": "cand-9498577c52fe",
-          "rank": 24,
+          "rank": 28,
           "total": 66.7,
           "rank_score": 66.7,
           "grade": "B",
@@ -1346,92 +1416,8 @@
           "first_seen": "2026-12-04"
         },
         {
-          "candidate_id": "cand-5afbca3a4af8",
-          "rank": 25,
-          "total": 66.7,
-          "rank_score": 66.7,
-          "grade": "B",
-          "confidence": 68,
-          "title": "佣金新欧洲的产品到产品规则，与支持",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "europe",
-            "north-america"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-f7d72047d38a",
-          "rank": 26,
-          "total": 66.7,
-          "rank_score": 66.7,
-          "grade": "B",
-          "confidence": 90,
-          "title": "市场监管总局发文提出：丰富文化休闲用品标准",
-          "industry_ids": [
-            "compliance"
-          ],
-          "region_ids": [
-            "china"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-2c15466eab0c",
-          "rank": 27,
-          "total": 66.5,
-          "rank_score": 66.5,
-          "grade": "B",
-          "confidence": 74,
-          "title": "印度美国佣金到卫星规则",
-          "industry_ids": [
-            "content"
-          ],
-          "region_ids": [
-            "south-asia",
-            "north-america"
-          ],
-          "first_seen": "2026-12-08"
-        },
-        {
-          "candidate_id": "cand-4c7f1add44ef",
-          "rank": 28,
-          "total": 66.3,
-          "rank_score": 66.3,
-          "grade": "B",
-          "confidence": 74,
-          "title": "中国上升扩张作为商业制造上升30%到40%",
-          "industry_ids": [
-            "manufacturing"
-          ],
-          "region_ids": [
-            "china",
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-9544a9dd06ba",
-          "rank": 29,
-          "total": 66.0,
-          "rank_score": 66.0,
-          "grade": "B",
-          "confidence": 66,
-          "title": "表示澳大利亚社交媒体禁令冲击1.5百万在首个年",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "oceania",
-            "north-america"
-          ],
-          "first_seen": "2026-12-07"
-        },
-        {
           "candidate_id": "cand-47ac5f7e9476",
-          "rank": 30,
+          "rank": 29,
           "total": 65.9,
           "rank_score": 65.9,
           "grade": "B",
@@ -1447,59 +1433,42 @@
           "first_seen": "2026-12-06"
         },
         {
-          "candidate_id": "cand-d06e14416d78",
-          "rank": 31,
-          "total": 65.8,
-          "rank_score": 65.8,
+          "candidate_id": "cand-8b1b6f9e06cb",
+          "rank": 30,
+          "total": 65.6,
+          "rank_score": 65.6,
           "grade": "B",
-          "confidence": 95,
-          "title": "印度，欧盟到关税削减但绿色合规",
+          "confidence": 72,
+          "title": "来自游戏到亚马逊:本地游戏到市场",
           "industry_ids": [
-            "compliance"
+            "gaming"
           ],
           "region_ids": [
-            "south-asia",
             "europe"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-11"
         },
         {
-          "candidate_id": "cand-f5f8d835b76d",
-          "rank": 32,
-          "total": 65.8,
-          "rank_score": 65.8,
+          "candidate_id": "cand-2c99db478a98",
+          "rank": 31,
+          "total": 65.2,
+          "rank_score": 65.2,
           "grade": "B",
-          "confidence": 70,
-          "title": "氪首发丨中科院西光所孵化，成立仅一年的光互连公司获多家产业链头部",
+          "confidence": 95,
+          "title": "监管与合规为11.5%的产品价格",
           "industry_ids": [
-            "crossborder"
+            "compliance",
+            "ai"
           ],
           "region_ids": [
-            "china"
+            "europe",
+            "north-america"
           ],
           "first_seen": "2026-12-10"
         },
         {
-          "candidate_id": "cand-274bc0da781b",
-          "rank": 33,
-          "total": 65.6,
-          "rank_score": 65.6,
-          "grade": "B",
-          "confidence": 62,
-          "title": "阿联酋企业信息差监管",
-          "industry_ids": [
-            "compliance",
-            "crossborder"
-          ],
-          "region_ids": [
-            "mena",
-            "north-america"
-          ],
-          "first_seen": "2026-12-08"
-        },
-        {
           "candidate_id": "cand-3fd4a1e7b095",
-          "rank": 34,
+          "rank": 32,
           "total": 65.2,
           "rank_score": 65.2,
           "grade": "B",
@@ -1514,76 +1483,124 @@
           "first_seen": "2026-12-10"
         },
         {
-          "candidate_id": "cand-2d5b794b76d6",
+          "candidate_id": "cand-ce68d4318851",
+          "rank": 33,
+          "total": 64.6,
+          "rank_score": 64.6,
+          "grade": "C",
+          "confidence": 72,
+          "title": "AI到帮助英国小型企业增长",
+          "industry_ids": [
+            "ai"
+          ],
+          "region_ids": [
+            "europe",
+            "north-america"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-6f2e02c2cb66",
+          "rank": 34,
+          "total": 64.4,
+          "rank_score": 64.4,
+          "grade": "C",
+          "confidence": 72,
+          "title": "上交所：本周对223起拉抬打压、虚假申报等证券异常交易行为采取了",
+          "industry_ids": [
+            "compliance"
+          ],
+          "region_ids": [
+            "china"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-b3d112c582be",
           "rank": 35,
-          "total": 65.1,
-          "rank_score": 65.1,
-          "grade": "B",
-          "confidence": 74,
-          "title": "关税有更少影响在进口与比关税，研究",
+          "total": 64.0,
+          "rank_score": 64.0,
+          "grade": "C",
+          "confidence": 92,
+          "title": "阿联酋新法律数据版权授权与监管",
+          "industry_ids": [
+            "compliance"
+          ],
+          "region_ids": [
+            "mena",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-23063799e8da",
+          "rank": 36,
+          "total": 63.7,
+          "rank_score": 63.7,
+          "grade": "C",
+          "confidence": 86,
+          "title": "这中小企业是仍在其关税",
           "industry_ids": [
             "crossborder"
-          ],
-          "region_ids": [
-            "europe",
-            "north-america"
-          ],
-          "first_seen": "2026-12-04"
-        },
-        {
-          "candidate_id": "cand-6be544e69f69",
-          "rank": 36,
-          "total": 64.8,
-          "rank_score": 64.8,
-          "grade": "C",
-          "confidence": 68,
-          "title": "企业将制造销售超过科技",
-          "industry_ids": [
-            "manufacturing"
-          ],
-          "region_ids": [
-            "europe",
-            "north-america"
-          ],
-          "first_seen": "2026-12-08"
-        },
-        {
-          "candidate_id": "cand-5f825ef0f617",
-          "rank": 37,
-          "total": 64.1,
-          "rank_score": 64.1,
-          "grade": "C",
-          "confidence": 88,
-          "title": "科技到在AI监管或风险全部",
-          "industry_ids": [
-            "compliance",
-            "ai"
           ],
           "region_ids": [
             "global",
             "north-america"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-10"
         },
         {
-          "candidate_id": "cand-7d39f67af28b",
-          "rank": 38,
-          "total": 63.1,
-          "rank_score": 63.1,
+          "candidate_id": "cand-ba27fdc65d2a",
+          "rank": 37,
+          "total": 63.6,
+          "rank_score": 63.6,
           "grade": "C",
-          "confidence": 88,
-          "title": "法案关键合规为中小企业与在2027到为新监管",
+          "confidence": 86,
+          "title": "仓储2%市场与货运影响",
           "industry_ids": [
-            "compliance"
+            "crossborder"
           ],
           "region_ids": [
-            "north-america"
+            "global",
+            "cis"
           ],
-          "first_seen": "2026-12-08"
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-9cc8aadfd564",
+          "rank": 38,
+          "total": 63.5,
+          "rank_score": 63.5,
+          "grade": "C",
+          "confidence": 74,
+          "title": "集团会长崔泰源人工智能需求缺口",
+          "industry_ids": [
+            "ai"
+          ],
+          "region_ids": [
+            "china"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-2d77f0587f41",
+          "rank": 39,
+          "total": 63.2,
+          "rank_score": 63.2,
+          "grade": "C",
+          "confidence": 62,
+          "title": "老板的需求比战斗机还难追，珠海航展AI干活，我看飞机",
+          "industry_ids": [
+            "ai"
+          ],
+          "region_ids": [
+            "china"
+          ],
+          "first_seen": "2026-12-11"
         },
         {
           "candidate_id": "cand-114978bc5191",
-          "rank": 39,
+          "rank": 40,
           "total": 62.9,
           "rank_score": 62.9,
           "grade": "C",
@@ -1599,24 +1616,42 @@
           "first_seen": "2026-12-08"
         },
         {
-          "candidate_id": "cand-1f3382d9d288",
-          "rank": 40,
+          "candidate_id": "cand-5f0951904eb5",
+          "rank": 41,
           "total": 62.9,
           "rank_score": 62.9,
           "grade": "C",
+          "confidence": 68,
+          "title": "阿联酋新AI法律:什么可与低于规则",
+          "industry_ids": [
+            "ai"
+          ],
+          "region_ids": [
+            "mena",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-23d844a565b4",
+          "rank": 42,
+          "total": 62.8,
+          "rank_score": 62.8,
+          "grade": "C",
           "confidence": 72,
-          "title": "视频丨11月电商物流指数环比小幅上升，服务下沉激发农村电商发展活",
+          "title": "埃及表示价格到规则出电力",
           "industry_ids": [
             "crossborder"
           ],
           "region_ids": [
-            "china"
+            "mena",
+            "cis"
           ],
           "first_seen": "2026-12-10"
         },
         {
           "candidate_id": "cand-5691e1bdd146",
-          "rank": 41,
+          "rank": 43,
           "total": 62.7,
           "rank_score": 62.7,
           "grade": "C",
@@ -1632,30 +1667,30 @@
           "first_seen": "2026-12-04"
         },
         {
-          "candidate_id": "cand-3e1638e88726",
-          "rank": 42,
-          "total": 62.4,
-          "rank_score": 62.4,
+          "candidate_id": "cand-7d52e36f07d8",
+          "rank": 44,
+          "total": 61.9,
+          "rank_score": 61.9,
           "grade": "C",
-          "confidence": 62,
-          "title": "马来西亚基金在低增长",
+          "confidence": 66,
+          "title": "中小企业关税信息差岗位在风险，警告",
           "industry_ids": [
             "crossborder"
           ],
           "region_ids": [
-            "sea",
+            "global",
             "north-america"
           ],
-          "first_seen": "2026-12-10"
+          "first_seen": "2026-12-09"
         },
         {
-          "candidate_id": "cand-c0654870c048",
-          "rank": 43,
+          "candidate_id": "cand-99d7d0a85bbd",
+          "rank": 45,
           "total": 61.9,
           "rank_score": 61.9,
           "grade": "C",
-          "confidence": 60,
-          "title": "小型-商业增长在洛杉矶",
+          "confidence": 90,
+          "title": "欧盟为小型企业低于新包装规则",
           "industry_ids": [
             "crossborder"
           ],
@@ -1663,60 +1698,11 @@
             "europe",
             "north-america"
           ],
-          "first_seen": "2026-12-07"
-        },
-        {
-          "candidate_id": "cand-d02486719bf2",
-          "rank": 44,
-          "total": 61.3,
-          "rank_score": 61.3,
-          "grade": "C",
-          "confidence": 72,
-          "title": "中央经济工作会议：要整体优化扩大内需政策，推动消费扩容提质，促进",
-          "industry_ids": [
-            "compliance"
-          ],
-          "region_ids": [
-            "china"
-          ],
           "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-c5c178b3e452",
-          "rank": 45,
-          "total": 61.0,
-          "rank_score": 61.0,
-          "grade": "C",
-          "confidence": 68,
-          "title": "阿联酋新AI法律:什么可与低于规则",
-          "industry_ids": [
-            "ai"
-          ],
-          "region_ids": [
-            "mena",
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-279e72efd399",
-          "rank": 46,
-          "total": 60.6,
-          "rank_score": 60.6,
-          "grade": "C",
-          "confidence": 66,
-          "title": "美妆与TikTok到电商增长",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "latam"
-          ],
-          "first_seen": "2026-12-04"
         },
         {
           "candidate_id": "cand-19af55a2ad73",
-          "rank": 47,
+          "rank": 46,
           "total": 60.4,
           "rank_score": 60.4,
           "grade": "C",
@@ -1732,22 +1718,38 @@
           "first_seen": "2026-12-01"
         },
         {
-          "candidate_id": "cand-f37fad58912c",
+          "candidate_id": "cand-7def628733d5",
+          "rank": 47,
+          "total": 60.1,
+          "rank_score": 60.1,
+          "grade": "C",
+          "confidence": 68,
+          "title": "马来西亚的年™2026马来西亚",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "sea",
+            "europe"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-e35bbeda9cb1",
           "rank": 48,
           "total": 60.0,
           "rank_score": 60.0,
           "grade": "C",
-          "confidence": 62,
-          "title": "肯尼亚中国贷款为扩张",
+          "confidence": 66,
+          "title": "法院新数字化制药规则超过费用",
           "industry_ids": [
-            "fintech",
             "crossborder"
           ],
           "region_ids": [
             "africa",
-            "china"
+            "north-america"
           ],
-          "first_seen": "2026-12-10"
+          "first_seen": "2026-12-08"
         },
         {
           "candidate_id": "cand-13e4218bb679",
@@ -1767,38 +1769,55 @@
           "first_seen": "2026-12-07"
         },
         {
-          "candidate_id": "cand-62b8a4716139",
+          "candidate_id": "cand-25ac98034f9e",
           "rank": 50,
+          "total": 59.8,
+          "rank_score": 59.8,
+          "grade": "C",
+          "confidence": 62,
+          "title": "监管到推动数字化创新在尼日利亚",
+          "industry_ids": [
+            "compliance",
+            "crossborder"
+          ],
+          "region_ids": [
+            "africa",
+            "north-america"
+          ],
+          "first_seen": "2026-12-05"
+        },
+        {
+          "candidate_id": "cand-6810c318a4aa",
+          "rank": 51,
           "total": 59.4,
           "rank_score": 59.4,
           "grade": "C",
-          "confidence": 70,
-          "title": "印度发布的为何关税超过",
+          "confidence": 62,
+          "title": "肯尼亚-美国健康法院规则健康",
           "industry_ids": [
             "crossborder"
           ],
           "region_ids": [
-            "south-asia",
+            "africa",
             "north-america"
           ],
           "first_seen": "2026-12-08"
         },
         {
-          "candidate_id": "cand-7d52e36f07d8",
-          "rank": 51,
-          "total": 58.3,
-          "rank_score": 58.3,
+          "candidate_id": "cand-df68f6076a46",
+          "rank": 52,
+          "total": 59.0,
+          "rank_score": 59.0,
           "grade": "C",
-          "confidence": 66,
-          "title": "中小企业关税信息差岗位在风险，警告",
+          "confidence": 62,
+          "title": "数据作为需求在加密货币",
           "industry_ids": [
             "crossborder"
           ],
           "region_ids": [
-            "oceania",
-            "north-america"
+            "europe"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-10"
         }
       ]
     },
@@ -1806,7 +1825,7 @@
       "window": "year",
       "key": "2026",
       "label": "2026年",
-      "count": 67,
+      "count": 68,
       "items": [
         {
           "candidate_id": "cand-fcec83287419",
@@ -1826,8 +1845,26 @@
           "first_seen": "2026-07-07"
         },
         {
-          "candidate_id": "cand-f18e1cd39f87",
+          "candidate_id": "cand-891743d4db6f",
           "rank": 2,
+          "total": 73.8,
+          "rank_score": 73.8,
+          "grade": "B",
+          "confidence": 95,
+          "title": "之后小时:监管与新的定价在尼日利亚",
+          "industry_ids": [
+            "compliance",
+            "ai"
+          ],
+          "region_ids": [
+            "africa",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-f18e1cd39f87",
+          "rank": 3,
           "total": 73.5,
           "rank_score": 73.5,
           "grade": "B",
@@ -1843,24 +1880,44 @@
           "first_seen": "2026-09-23"
         },
         {
-          "candidate_id": "cand-167c06a1faa1",
-          "rank": 3,
-          "total": 72.1,
-          "rank_score": 72.1,
+          "candidate_id": "cand-fccf878d9916",
+          "rank": 4,
+          "total": 73.0,
+          "rank_score": 73.0,
           "grade": "B",
-          "confidence": 70,
-          "title": "纽约是AI到上升‘政策",
+          "confidence": 95,
+          "title": "数字化的与到稳定币跨境支付",
           "industry_ids": [
-            "ai"
+            "crossborder",
+            "fintech"
           ],
           "region_ids": [
+            "europe",
             "north-america"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-8069819540d2",
+          "rank": 5,
+          "total": 72.8,
+          "rank_score": 72.8,
+          "grade": "B",
+          "confidence": 86,
+          "title": "英国在AI增长提振;石油价格冲击",
+          "industry_ids": [
+            "ai",
+            "compliance"
+          ],
+          "region_ids": [
+            "europe",
+            "north-america"
+          ],
+          "first_seen": "2026-12-11"
         },
         {
           "candidate_id": "cand-8edf40c66d06",
-          "rank": 4,
+          "rank": 6,
           "total": 72.1,
           "rank_score": 72.1,
           "grade": "B",
@@ -1876,57 +1933,8 @@
           "first_seen": "2026-12-09"
         },
         {
-          "candidate_id": "cand-5b971d2819d5",
-          "rank": 5,
-          "total": 71.8,
-          "rank_score": 71.8,
-          "grade": "B",
-          "confidence": 90,
-          "title": "头部平台为监管合规在为计划",
-          "industry_ids": [
-            "compliance"
-          ],
-          "region_ids": [
-            "europe",
-            "north-america"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-8e59f4e085ec",
-          "rank": 6,
-          "total": 71.7,
-          "rank_score": 71.7,
-          "grade": "B",
-          "confidence": 74,
-          "title": "新美国进口规则为2027电商品牌’库存",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-46dea2f73b69",
-          "rank": 7,
-          "total": 71.6,
-          "rank_score": 71.6,
-          "grade": "B",
-          "confidence": 90,
-          "title": "印度出口到到由岗位到报告",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "south-asia"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
           "candidate_id": "cand-eb893f7884d8",
-          "rank": 8,
+          "rank": 7,
           "total": 71.3,
           "rank_score": 71.3,
           "grade": "B",
@@ -1942,7 +1950,7 @@
         },
         {
           "candidate_id": "cand-4dcfef6e2a21",
-          "rank": 9,
+          "rank": 8,
           "total": 71.2,
           "rank_score": 71.2,
           "grade": "B",
@@ -1960,7 +1968,7 @@
         },
         {
           "candidate_id": "cand-ac81d1f97c7b",
-          "rank": 10,
+          "rank": 9,
           "total": 71.2,
           "rank_score": 71.2,
           "grade": "B",
@@ -1975,42 +1983,25 @@
           "first_seen": "2026-12-05"
         },
         {
-          "candidate_id": "cand-deb93faf771a",
-          "rank": 11,
-          "total": 71.1,
-          "rank_score": 71.1,
+          "candidate_id": "cand-9b8a611947b5",
+          "rank": 10,
+          "total": 70.5,
+          "rank_score": 70.5,
           "grade": "B",
-          "confidence": 90,
-          "title": "“如何可企业低于监管?”",
+          "confidence": 72,
+          "title": "关税不变化，海关超过进口来自英国",
           "industry_ids": [
-            "compliance"
+            "crossborder"
           ],
           "region_ids": [
-            "africa",
-            "north-america"
-          ],
-          "first_seen": "2026-12-07"
-        },
-        {
-          "candidate_id": "cand-3eef84985eda",
-          "rank": 12,
-          "total": 71.0,
-          "rank_score": 71.0,
-          "grade": "B",
-          "confidence": 94,
-          "title": "马来西亚数据需求作为AI电网",
-          "industry_ids": [
-            "ai"
-          ],
-          "region_ids": [
-            "sea",
+            "europe",
             "north-america"
           ],
           "first_seen": "2026-12-10"
         },
         {
           "candidate_id": "cand-9a49ebb8c815",
-          "rank": 13,
+          "rank": 11,
           "total": 70.4,
           "rank_score": 70.4,
           "grade": "B",
@@ -2028,7 +2019,7 @@
         },
         {
           "candidate_id": "cand-2478cee95014",
-          "rank": 14,
+          "rank": 12,
           "total": 70.2,
           "rank_score": 70.2,
           "grade": "B",
@@ -2045,7 +2036,7 @@
         },
         {
           "candidate_id": "cand-1c69d581bc5b",
-          "rank": 15,
+          "rank": 13,
           "total": 69.9,
           "rank_score": 69.9,
           "grade": "B",
@@ -2061,42 +2052,24 @@
           "first_seen": "2026-11-26"
         },
         {
-          "candidate_id": "cand-4a874390fd2c",
-          "rank": 16,
-          "total": 69.7,
-          "rank_score": 69.7,
+          "candidate_id": "cand-3bd5e3e51eae",
+          "rank": 14,
+          "total": 69.6,
+          "rank_score": 69.6,
           "grade": "B",
-          "confidence": 88,
-          "title": "可能关税52低于美国",
+          "confidence": 72,
+          "title": "工作增长在2025在在医疗",
           "industry_ids": [
-            "ai"
+            "crossborder"
           ],
           "region_ids": [
-            "south-asia",
-            "mena"
+            "east-asia"
           ],
-          "first_seen": "2026-12-03"
-        },
-        {
-          "candidate_id": "cand-f53f658ac001",
-          "rank": 17,
-          "total": 69.5,
-          "rank_score": 69.5,
-          "grade": "B",
-          "confidence": 90,
-          "title": "尼日利亚十亿太阳能板，中国93%",
-          "industry_ids": [
-            "green"
-          ],
-          "region_ids": [
-            "africa",
-            "china"
-          ],
-          "first_seen": "2026-12-10"
+          "first_seen": "2026-12-11"
         },
         {
           "candidate_id": "cand-7afd79873983",
-          "rank": 18,
+          "rank": 15,
           "total": 69.4,
           "rank_score": 69.4,
           "grade": "B",
@@ -2111,42 +2084,58 @@
           "first_seen": "2026-12-09"
         },
         {
-          "candidate_id": "cand-7b1165bd3dcb",
-          "rank": 19,
+          "candidate_id": "cand-e2d13fe78b3b",
+          "rank": 16,
           "total": 69.4,
           "rank_score": 69.4,
           "grade": "B",
-          "confidence": 92,
-          "title": "合作SEBI到投资在平台",
+          "confidence": 60,
+          "title": "禁令是日为企业到销售许多产品",
+          "industry_ids": [
+            "compliance",
+            "crossborder"
+          ],
+          "region_ids": [
+            "global",
+            "north-america"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-997d91933a00",
+          "rank": 17,
+          "total": 69.1,
+          "rank_score": 69.1,
+          "grade": "B",
+          "confidence": 88,
+          "title": "法案关键合规为中小企业与在2027到为新监管",
           "industry_ids": [
             "compliance"
           ],
           "region_ids": [
-            "south-asia",
             "north-america"
           ],
           "first_seen": "2026-12-09"
         },
         {
-          "candidate_id": "cand-fe5aebcac76c",
-          "rank": 20,
-          "total": 69.3,
-          "rank_score": 69.3,
+          "candidate_id": "cand-d2513d443e26",
+          "rank": 18,
+          "total": 69.0,
+          "rank_score": 69.0,
           "grade": "B",
           "confidence": 74,
-          "title": "全球制造在课程为最佳年2021供应",
+          "title": "月中国电商物流指数稳中略升",
           "industry_ids": [
-            "manufacturing"
+            "crossborder"
           ],
           "region_ids": [
-            "europe",
-            "north-america"
+            "china"
           ],
-          "first_seen": "2026-12-03"
+          "first_seen": "2026-12-11"
         },
         {
           "candidate_id": "cand-91fe1ac2ac35",
-          "rank": 21,
+          "rank": 19,
           "total": 68.9,
           "rank_score": 68.9,
           "grade": "B",
@@ -2163,8 +2152,92 @@
           "first_seen": "2026-11-17"
         },
         {
-          "candidate_id": "cand-17d7eec79052",
+          "candidate_id": "cand-94743eb7af89",
+          "rank": 20,
+          "total": 68.9,
+          "rank_score": 68.9,
+          "grade": "B",
+          "confidence": 74,
+          "title": "印度美国佣金到卫星规则",
+          "industry_ids": [
+            "content"
+          ],
+          "region_ids": [
+            "south-asia",
+            "north-america"
+          ],
+          "first_seen": "2026-12-08"
+        },
+        {
+          "candidate_id": "cand-21817a7219db",
+          "rank": 21,
+          "total": 68.8,
+          "rank_score": 68.8,
+          "grade": "B",
+          "confidence": 74,
+          "title": "阿联酋:更新监管为进口",
+          "industry_ids": [
+            "compliance",
+            "crossborder"
+          ],
+          "region_ids": [
+            "mena"
+          ],
+          "first_seen": "2026-12-09"
+        },
+        {
+          "candidate_id": "cand-993c1a30c5be",
           "rank": 22,
+          "total": 68.8,
+          "rank_score": 68.8,
+          "grade": "B",
+          "confidence": 70,
+          "title": "推动进入作为旅行需求",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-4a874390fd2c",
+          "rank": 23,
+          "total": 68.7,
+          "rank_score": 68.7,
+          "grade": "B",
+          "confidence": 88,
+          "title": "可能关税52低于美国",
+          "industry_ids": [
+            "ai"
+          ],
+          "region_ids": [
+            "south-asia",
+            "mena"
+          ],
+          "first_seen": "2026-12-03"
+        },
+        {
+          "candidate_id": "cand-fe5aebcac76c",
+          "rank": 24,
+          "total": 68.3,
+          "rank_score": 68.3,
+          "grade": "B",
+          "confidence": 74,
+          "title": "全球制造在课程为最佳年2021供应",
+          "industry_ids": [
+            "manufacturing"
+          ],
+          "region_ids": [
+            "europe",
+            "north-america"
+          ],
+          "first_seen": "2026-12-03"
+        },
+        {
+          "candidate_id": "cand-17d7eec79052",
+          "rank": 25,
           "total": 68.2,
           "rank_score": 68.2,
           "grade": "B",
@@ -2181,7 +2254,7 @@
         },
         {
           "candidate_id": "cand-731cbb8a1fae",
-          "rank": 23,
+          "rank": 26,
           "total": 68.1,
           "rank_score": 68.1,
           "grade": "B",
@@ -2198,7 +2271,7 @@
         },
         {
           "candidate_id": "cand-d7709665b5ce",
-          "rank": 24,
+          "rank": 27,
           "total": 68.1,
           "rank_score": 68.1,
           "grade": "B",
@@ -2214,8 +2287,25 @@
           "first_seen": "2026-12-09"
         },
         {
+          "candidate_id": "cand-3797e28a89f8",
+          "rank": 28,
+          "total": 68.1,
+          "rank_score": 68.1,
+          "grade": "B",
+          "confidence": 70,
+          "title": "行业增长计划在更新到百万",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "oceania",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
           "candidate_id": "cand-d1d9a1cfc364",
-          "rank": 25,
+          "rank": 29,
           "total": 67.8,
           "rank_score": 67.8,
           "grade": "B",
@@ -2230,24 +2320,24 @@
           "first_seen": "2026-12-08"
         },
         {
-          "candidate_id": "cand-f047dfb44bbb",
-          "rank": 26,
+          "candidate_id": "cand-33be8e01fdbe",
+          "rank": 30,
           "total": 67.7,
           "rank_score": 67.7,
           "grade": "B",
           "confidence": 66,
-          "title": "肯尼亚到开设上升银行业数据作为新金融科技规则",
+          "title": "网络安全创始人为销售",
           "industry_ids": [
-            "fintech"
+            "crossborder"
           ],
           "region_ids": [
-            "africa"
+            "europe"
           ],
-          "first_seen": "2026-11-27"
+          "first_seen": "2026-12-11"
         },
         {
           "candidate_id": "cand-36f97c4e197f",
-          "rank": 27,
+          "rank": 31,
           "total": 67.6,
           "rank_score": 67.6,
           "grade": "B",
@@ -2263,8 +2353,41 @@
           "first_seen": "2026-07-14"
         },
         {
+          "candidate_id": "cand-365dfdd3f1b9",
+          "rank": 32,
+          "total": 67.5,
+          "rank_score": 67.5,
+          "grade": "B",
+          "confidence": 72,
+          "title": "现在为与加密货币:首个为数字化",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "europe"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-b069161d6edd",
+          "rank": 33,
+          "total": 67.5,
+          "rank_score": 67.5,
+          "grade": "B",
+          "confidence": 88,
+          "title": "宠物行业推动增长在运输",
+          "industry_ids": [
+            "pet"
+          ],
+          "region_ids": [
+            "china",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
           "candidate_id": "cand-c5877b408058",
-          "rank": 28,
+          "rank": 34,
           "total": 67.4,
           "rank_score": 67.4,
           "grade": "B",
@@ -2280,7 +2403,7 @@
         },
         {
           "candidate_id": "cand-00e52dd9b03e",
-          "rank": 29,
+          "rank": 35,
           "total": 67.4,
           "rank_score": 67.4,
           "grade": "B",
@@ -2296,76 +2419,44 @@
           "first_seen": "2026-12-10"
         },
         {
-          "candidate_id": "cand-2faf736f62af",
-          "rank": 30,
-          "total": 67.3,
-          "rank_score": 67.3,
-          "grade": "B",
-          "confidence": 86,
-          "title": "本地企业在在建筑，城市支持与关税",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "global",
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-bbd781840c40",
-          "rank": 31,
+          "candidate_id": "cand-4f4187f2cb4b",
+          "rank": 36,
           "total": 67.2,
           "rank_score": 67.2,
           "grade": "B",
-          "confidence": 74,
-          "title": "商业有年的内容.AI可帮助到工作",
+          "confidence": 66,
+          "title": "韩国43监管变化到在小型企业",
           "industry_ids": [
-            "content"
-          ],
-          "region_ids": [
-            "europe",
-            "north-america"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-bc1a6749c5f1",
-          "rank": 32,
-          "total": 67.1,
-          "rank_score": 67.1,
-          "grade": "B",
-          "confidence": 64,
-          "title": "“高需求”:线上购物者在作为线下",
-          "industry_ids": [
+            "compliance",
             "crossborder"
           ],
           "region_ids": [
-            "oceania",
-            "europe"
+            "east-asia",
+            "north-america"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-11"
         },
         {
-          "candidate_id": "cand-84c579228fa0",
-          "rank": 33,
-          "total": 66.9,
-          "rank_score": 66.9,
+          "candidate_id": "cand-6194a05a0378",
+          "rank": 37,
+          "total": 67.0,
+          "rank_score": 67.0,
           "grade": "B",
-          "confidence": 72,
-          "title": "AI到帮助英国小型企业增长",
+          "confidence": 70,
+          "title": "增长关税，关税与的政策",
           "industry_ids": [
+            "compliance",
             "ai"
           ],
           "region_ids": [
-            "europe",
-            "north-america"
+            "north-america",
+            "europe"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-11-28"
         },
         {
           "candidate_id": "cand-d437276be348",
-          "rank": 34,
+          "rank": 38,
           "total": 66.7,
           "rank_score": 66.7,
           "grade": "B",
@@ -2382,7 +2473,7 @@
         },
         {
           "candidate_id": "cand-9498577c52fe",
-          "rank": 35,
+          "rank": 39,
           "total": 66.7,
           "rank_score": 66.7,
           "grade": "B",
@@ -2398,92 +2489,8 @@
           "first_seen": "2026-12-04"
         },
         {
-          "candidate_id": "cand-5afbca3a4af8",
-          "rank": 36,
-          "total": 66.7,
-          "rank_score": 66.7,
-          "grade": "B",
-          "confidence": 68,
-          "title": "佣金新欧洲的产品到产品规则，与支持",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "europe",
-            "north-america"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-f7d72047d38a",
-          "rank": 37,
-          "total": 66.7,
-          "rank_score": 66.7,
-          "grade": "B",
-          "confidence": 90,
-          "title": "市场监管总局发文提出：丰富文化休闲用品标准",
-          "industry_ids": [
-            "compliance"
-          ],
-          "region_ids": [
-            "china"
-          ],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "candidate_id": "cand-2c15466eab0c",
-          "rank": 38,
-          "total": 66.5,
-          "rank_score": 66.5,
-          "grade": "B",
-          "confidence": 74,
-          "title": "印度美国佣金到卫星规则",
-          "industry_ids": [
-            "content"
-          ],
-          "region_ids": [
-            "south-asia",
-            "north-america"
-          ],
-          "first_seen": "2026-12-08"
-        },
-        {
-          "candidate_id": "cand-4c7f1add44ef",
-          "rank": 39,
-          "total": 66.3,
-          "rank_score": 66.3,
-          "grade": "B",
-          "confidence": 74,
-          "title": "中国上升扩张作为商业制造上升30%到40%",
-          "industry_ids": [
-            "manufacturing"
-          ],
-          "region_ids": [
-            "china",
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-9544a9dd06ba",
-          "rank": 40,
-          "total": 66.0,
-          "rank_score": 66.0,
-          "grade": "B",
-          "confidence": 66,
-          "title": "表示澳大利亚社交媒体禁令冲击1.5百万在首个年",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "oceania",
-            "north-america"
-          ],
-          "first_seen": "2026-12-07"
-        },
-        {
           "candidate_id": "cand-47ac5f7e9476",
-          "rank": 41,
+          "rank": 40,
           "total": 65.9,
           "rank_score": 65.9,
           "grade": "B",
@@ -2499,59 +2506,42 @@
           "first_seen": "2026-12-06"
         },
         {
-          "candidate_id": "cand-d06e14416d78",
-          "rank": 42,
-          "total": 65.8,
-          "rank_score": 65.8,
+          "candidate_id": "cand-8b1b6f9e06cb",
+          "rank": 41,
+          "total": 65.6,
+          "rank_score": 65.6,
           "grade": "B",
-          "confidence": 95,
-          "title": "印度，欧盟到关税削减但绿色合规",
+          "confidence": 72,
+          "title": "来自游戏到亚马逊:本地游戏到市场",
           "industry_ids": [
-            "compliance"
+            "gaming"
           ],
           "region_ids": [
-            "south-asia",
             "europe"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-11"
         },
         {
-          "candidate_id": "cand-f5f8d835b76d",
-          "rank": 43,
-          "total": 65.8,
-          "rank_score": 65.8,
+          "candidate_id": "cand-2c99db478a98",
+          "rank": 42,
+          "total": 65.2,
+          "rank_score": 65.2,
           "grade": "B",
-          "confidence": 70,
-          "title": "氪首发丨中科院西光所孵化，成立仅一年的光互连公司获多家产业链头部",
+          "confidence": 95,
+          "title": "监管与合规为11.5%的产品价格",
           "industry_ids": [
-            "crossborder"
+            "compliance",
+            "ai"
           ],
           "region_ids": [
-            "china"
+            "europe",
+            "north-america"
           ],
           "first_seen": "2026-12-10"
         },
         {
-          "candidate_id": "cand-274bc0da781b",
-          "rank": 44,
-          "total": 65.6,
-          "rank_score": 65.6,
-          "grade": "B",
-          "confidence": 62,
-          "title": "阿联酋企业信息差监管",
-          "industry_ids": [
-            "compliance",
-            "crossborder"
-          ],
-          "region_ids": [
-            "mena",
-            "north-america"
-          ],
-          "first_seen": "2026-12-08"
-        },
-        {
           "candidate_id": "cand-3fd4a1e7b095",
-          "rank": 45,
+          "rank": 43,
           "total": 65.2,
           "rank_score": 65.2,
           "grade": "B",
@@ -2566,60 +2556,76 @@
           "first_seen": "2026-12-10"
         },
         {
-          "candidate_id": "cand-2d5b794b76d6",
-          "rank": 46,
-          "total": 65.1,
-          "rank_score": 65.1,
-          "grade": "B",
-          "confidence": 74,
-          "title": "关税有更少影响在进口与比关税，研究",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "europe",
-            "north-america"
-          ],
-          "first_seen": "2026-12-04"
-        },
-        {
-          "candidate_id": "cand-6be544e69f69",
-          "rank": 47,
+          "candidate_id": "cand-fc3b8609e954",
+          "rank": 44,
           "total": 64.8,
           "rank_score": 64.8,
           "grade": "C",
-          "confidence": 68,
-          "title": "企业将制造销售超过科技",
+          "confidence": 60,
+          "title": "SEBI规则:投资人可能市场在刚刚5商业日",
           "industry_ids": [
-            "manufacturing"
+            "compliance",
+            "crossborder"
+          ],
+          "region_ids": [
+            "south-asia",
+            "north-america"
+          ],
+          "first_seen": "2026-11-28"
+        },
+        {
+          "candidate_id": "cand-ce68d4318851",
+          "rank": 45,
+          "total": 64.6,
+          "rank_score": 64.6,
+          "grade": "C",
+          "confidence": 72,
+          "title": "AI到帮助英国小型企业增长",
+          "industry_ids": [
+            "ai"
           ],
           "region_ids": [
             "europe",
             "north-america"
           ],
-          "first_seen": "2026-12-08"
+          "first_seen": "2026-12-11"
         },
         {
-          "candidate_id": "cand-5f825ef0f617",
-          "rank": 48,
-          "total": 64.1,
-          "rank_score": 64.1,
+          "candidate_id": "cand-6f2e02c2cb66",
+          "rank": 46,
+          "total": 64.4,
+          "rank_score": 64.4,
           "grade": "C",
-          "confidence": 88,
-          "title": "科技到在AI监管或风险全部",
+          "confidence": 72,
+          "title": "上交所：本周对223起拉抬打压、虚假申报等证券异常交易行为采取了",
           "industry_ids": [
-            "compliance",
-            "ai"
+            "compliance"
           ],
           "region_ids": [
-            "global",
+            "china"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-b3d112c582be",
+          "rank": 47,
+          "total": 64.0,
+          "rank_score": 64.0,
+          "grade": "C",
+          "confidence": 92,
+          "title": "阿联酋新法律数据版权授权与监管",
+          "industry_ids": [
+            "compliance"
+          ],
+          "region_ids": [
+            "mena",
             "north-america"
           ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-10"
         },
         {
           "candidate_id": "cand-a858ea722580",
-          "rank": 49,
+          "rank": 48,
           "total": 63.8,
           "rank_score": 63.8,
           "grade": "C",
@@ -2636,7 +2642,7 @@
         },
         {
           "candidate_id": "cand-6d73dba5d49d",
-          "rank": 50,
+          "rank": 49,
           "total": 63.7,
           "rank_score": 63.7,
           "grade": "C",
@@ -2652,24 +2658,74 @@
           "first_seen": "2026-03-03"
         },
         {
-          "candidate_id": "cand-7d39f67af28b",
-          "rank": 51,
-          "total": 63.1,
-          "rank_score": 63.1,
+          "candidate_id": "cand-23063799e8da",
+          "rank": 50,
+          "total": 63.7,
+          "rank_score": 63.7,
           "grade": "C",
-          "confidence": 88,
-          "title": "法案关键合规为中小企业与在2027到为新监管",
+          "confidence": 86,
+          "title": "这中小企业是仍在其关税",
           "industry_ids": [
-            "compliance"
+            "crossborder"
           ],
           "region_ids": [
+            "global",
             "north-america"
           ],
-          "first_seen": "2026-12-08"
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-ba27fdc65d2a",
+          "rank": 51,
+          "total": 63.6,
+          "rank_score": 63.6,
+          "grade": "C",
+          "confidence": 86,
+          "title": "仓储2%市场与货运影响",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "global",
+            "cis"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-9cc8aadfd564",
+          "rank": 52,
+          "total": 63.5,
+          "rank_score": 63.5,
+          "grade": "C",
+          "confidence": 74,
+          "title": "集团会长崔泰源人工智能需求缺口",
+          "industry_ids": [
+            "ai"
+          ],
+          "region_ids": [
+            "china"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-2d77f0587f41",
+          "rank": 53,
+          "total": 63.2,
+          "rank_score": 63.2,
+          "grade": "C",
+          "confidence": 62,
+          "title": "老板的需求比战斗机还难追，珠海航展AI干活，我看飞机",
+          "industry_ids": [
+            "ai"
+          ],
+          "region_ids": [
+            "china"
+          ],
+          "first_seen": "2026-12-11"
         },
         {
           "candidate_id": "cand-114978bc5191",
-          "rank": 52,
+          "rank": 54,
           "total": 62.9,
           "rank_score": 62.9,
           "grade": "C",
@@ -2685,24 +2741,42 @@
           "first_seen": "2026-12-08"
         },
         {
-          "candidate_id": "cand-1f3382d9d288",
-          "rank": 53,
+          "candidate_id": "cand-5f0951904eb5",
+          "rank": 55,
           "total": 62.9,
           "rank_score": 62.9,
           "grade": "C",
+          "confidence": 68,
+          "title": "阿联酋新AI法律:什么可与低于规则",
+          "industry_ids": [
+            "ai"
+          ],
+          "region_ids": [
+            "mena",
+            "north-america"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-23d844a565b4",
+          "rank": 56,
+          "total": 62.8,
+          "rank_score": 62.8,
+          "grade": "C",
           "confidence": 72,
-          "title": "视频丨11月电商物流指数环比小幅上升，服务下沉激发农村电商发展活",
+          "title": "埃及表示价格到规则出电力",
           "industry_ids": [
             "crossborder"
           ],
           "region_ids": [
-            "china"
+            "mena",
+            "cis"
           ],
           "first_seen": "2026-12-10"
         },
         {
           "candidate_id": "cand-4562230f46b8",
-          "rank": 54,
+          "rank": 57,
           "total": 62.7,
           "rank_score": 62.7,
           "grade": "C",
@@ -2720,7 +2794,7 @@
         },
         {
           "candidate_id": "cand-5691e1bdd146",
-          "rank": 55,
+          "rank": 58,
           "total": 62.7,
           "rank_score": 62.7,
           "grade": "C",
@@ -2736,30 +2810,30 @@
           "first_seen": "2026-12-04"
         },
         {
-          "candidate_id": "cand-3e1638e88726",
-          "rank": 56,
-          "total": 62.4,
-          "rank_score": 62.4,
+          "candidate_id": "cand-7d52e36f07d8",
+          "rank": 59,
+          "total": 61.9,
+          "rank_score": 61.9,
           "grade": "C",
-          "confidence": 62,
-          "title": "马来西亚基金在低增长",
+          "confidence": 66,
+          "title": "中小企业关税信息差岗位在风险，警告",
           "industry_ids": [
             "crossborder"
           ],
           "region_ids": [
-            "sea",
+            "global",
             "north-america"
           ],
-          "first_seen": "2026-12-10"
+          "first_seen": "2026-12-09"
         },
         {
-          "candidate_id": "cand-c0654870c048",
-          "rank": 57,
+          "candidate_id": "cand-99d7d0a85bbd",
+          "rank": 60,
           "total": 61.9,
           "rank_score": 61.9,
           "grade": "C",
-          "confidence": 60,
-          "title": "小型-商业增长在洛杉矶",
+          "confidence": 90,
+          "title": "欧盟为小型企业低于新包装规则",
           "industry_ids": [
             "crossborder"
           ],
@@ -2767,77 +2841,11 @@
             "europe",
             "north-america"
           ],
-          "first_seen": "2026-12-07"
-        },
-        {
-          "candidate_id": "cand-d02486719bf2",
-          "rank": 58,
-          "total": 61.3,
-          "rank_score": 61.3,
-          "grade": "C",
-          "confidence": 72,
-          "title": "中央经济工作会议：要整体优化扩大内需政策，推动消费扩容提质，促进",
-          "industry_ids": [
-            "compliance"
-          ],
-          "region_ids": [
-            "china"
-          ],
           "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-c5c178b3e452",
-          "rank": 59,
-          "total": 61.0,
-          "rank_score": 61.0,
-          "grade": "C",
-          "confidence": 68,
-          "title": "阿联酋新AI法律:什么可与低于规则",
-          "industry_ids": [
-            "ai"
-          ],
-          "region_ids": [
-            "mena",
-            "north-america"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-5b70e73abbb2",
-          "rank": 60,
-          "total": 60.7,
-          "rank_score": 60.7,
-          "grade": "C",
-          "confidence": 64,
-          "title": "新加坡为美国之后关税",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "sea",
-            "north-america"
-          ],
-          "first_seen": "2026-11-27"
-        },
-        {
-          "candidate_id": "cand-279e72efd399",
-          "rank": 61,
-          "total": 60.6,
-          "rank_score": 60.6,
-          "grade": "C",
-          "confidence": 66,
-          "title": "美妆与TikTok到电商增长",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "latam"
-          ],
-          "first_seen": "2026-12-04"
         },
         {
           "candidate_id": "cand-19af55a2ad73",
-          "rank": 62,
+          "rank": 61,
           "total": 60.4,
           "rank_score": 60.4,
           "grade": "C",
@@ -2853,43 +2861,42 @@
           "first_seen": "2026-12-01"
         },
         {
-          "candidate_id": "cand-f37fad58912c",
+          "candidate_id": "cand-7def628733d5",
+          "rank": 62,
+          "total": 60.1,
+          "rank_score": 60.1,
+          "grade": "C",
+          "confidence": 68,
+          "title": "马来西亚的年™2026马来西亚",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "sea",
+            "europe"
+          ],
+          "first_seen": "2026-12-11"
+        },
+        {
+          "candidate_id": "cand-e35bbeda9cb1",
           "rank": 63,
           "total": 60.0,
           "rank_score": 60.0,
           "grade": "C",
-          "confidence": 62,
-          "title": "肯尼亚中国贷款为扩张",
+          "confidence": 66,
+          "title": "法院新数字化制药规则超过费用",
           "industry_ids": [
-            "fintech",
             "crossborder"
           ],
           "region_ids": [
             "africa",
-            "china"
-          ],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "candidate_id": "cand-3cc0831d54cd",
-          "rank": 64,
-          "total": 59.9,
-          "rank_score": 59.9,
-          "grade": "C",
-          "confidence": 74,
-          "title": "印度-美国关税:最新",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "south-asia",
             "north-america"
           ],
-          "first_seen": "2026-11-27"
+          "first_seen": "2026-12-08"
         },
         {
           "candidate_id": "cand-13e4218bb679",
-          "rank": 65,
+          "rank": 64,
           "total": 59.9,
           "rank_score": 59.9,
           "grade": "C",
@@ -2905,13 +2912,64 @@
           "first_seen": "2026-12-07"
         },
         {
-          "candidate_id": "cand-62b8a4716139",
+          "candidate_id": "cand-25ac98034f9e",
+          "rank": 65,
+          "total": 59.8,
+          "rank_score": 59.8,
+          "grade": "C",
+          "confidence": 62,
+          "title": "监管到推动数字化创新在尼日利亚",
+          "industry_ids": [
+            "compliance",
+            "crossborder"
+          ],
+          "region_ids": [
+            "africa",
+            "north-america"
+          ],
+          "first_seen": "2026-12-05"
+        },
+        {
+          "candidate_id": "cand-6810c318a4aa",
           "rank": 66,
           "total": 59.4,
           "rank_score": 59.4,
           "grade": "C",
-          "confidence": 70,
-          "title": "印度发布的为何关税超过",
+          "confidence": 62,
+          "title": "肯尼亚-美国健康法院规则健康",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "africa",
+            "north-america"
+          ],
+          "first_seen": "2026-12-08"
+        },
+        {
+          "candidate_id": "cand-df68f6076a46",
+          "rank": 67,
+          "total": 59.0,
+          "rank_score": 59.0,
+          "grade": "C",
+          "confidence": 62,
+          "title": "数据作为需求在加密货币",
+          "industry_ids": [
+            "crossborder"
+          ],
+          "region_ids": [
+            "europe"
+          ],
+          "first_seen": "2026-12-10"
+        },
+        {
+          "candidate_id": "cand-67d5a48ea135",
+          "rank": 68,
+          "total": 57.5,
+          "rank_score": 57.5,
+          "grade": "C",
+          "confidence": 60,
+          "title": "新规则来自什么变化为注册与企业?",
           "industry_ids": [
             "crossborder"
           ],
@@ -2919,24 +2977,7 @@
             "south-asia",
             "north-america"
           ],
-          "first_seen": "2026-12-08"
-        },
-        {
-          "candidate_id": "cand-7d52e36f07d8",
-          "rank": 67,
-          "total": 58.3,
-          "rank_score": 58.3,
-          "grade": "C",
-          "confidence": 66,
-          "title": "中小企业关税信息差岗位在风险，警告",
-          "industry_ids": [
-            "crossborder"
-          ],
-          "region_ids": [
-            "oceania",
-            "north-america"
-          ],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-11-30"
         }
       ]
     }
